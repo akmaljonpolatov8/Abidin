@@ -130,7 +130,7 @@ export default function Login({ onLogin }) {
           </form>
 
           <div className="mt-6 rounded-[8px] bg-[#003366]/5 px-4 py-3 text-center text-xs text-[#003366]/70">
-            <p>Admin: admin / abidin2025</p>
+            <p>Tizimga kirish uchun admin yoki kassir ma'lumotlarini kiriting</p>
           </div>
         </div>
       </div>
